@@ -3,3 +3,4 @@ This is the strongly-coupled LETKF applied to the Climate Forecast System versio
 
 #### Getting Started
 * [[Compiling]]
+* [[Downloading Data]]
