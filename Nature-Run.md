@@ -1,3 +1,5 @@
+**Previous step in _Getting Started_:[[Downloading Data]]**
+
 To freely run the CFS model for a month given T62 initial conditions, producing output every 6 hours, run the following:
 
 ```
