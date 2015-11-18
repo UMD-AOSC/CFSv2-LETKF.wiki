@@ -12,6 +12,10 @@ ln -s makefile.dt2_intel.mk makefile.mk
 ln -s setenv.dt2_intel.sh setenv.sh
 ```
 
+####Number of processors
+The ``NPROC_OM`` and ``NPROC_AM`` environment variables in ``setenv.sh`` are responsible for determining the number of cores for the CFS. As configured for DT2, the coupler and ocean model run on one node using 1 and 19 cores, respectively, and the atmosphere model runs with 20 cores on another node. These setting will depend on the computer being used, but in general you'll want to make sure there are enough cores for the ocean model, if it has too few errors might occur.
+
+
 ##Building CFS
 To build the CFS (assuming using a bash shell):
 
@@ -40,5 +44,4 @@ Check to make sure the following end files are produced in `util/bin/`
 
 NOTE: using `make` in parallel build mode (i.e. `make -j n`) should work for most of the components. However, the original make files for some of the components (especially the GFS) do not have the dependencies defined correctly, so if there are build errors try rerunning make without parallel mode.
 
----
-**Next step in Getting Started: [[Downloading Data]]**
+**Next step in _Getting Started_: [[Downloading Data]]**
