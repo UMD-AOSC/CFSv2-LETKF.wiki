@@ -39,3 +39,6 @@ Check to make sure the following end files are produced in `util/bin/`
 * `sscycle`
 
 NOTE: using `make` in parallel build mode (i.e. `make -j n`) should work for most of the components. However, the original make files for some of the components (especially the GFS) do not have the dependencies defined correctly, so if there are build errors try rerunning make without parallel mode.
+
+---
+**Next step in Getting Started: [[Downloading Data]]**
