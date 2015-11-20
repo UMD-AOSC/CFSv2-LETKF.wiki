@@ -5,3 +5,6 @@ After obtaining the CFSv2-LETKF repository, the following steps should get one r
 * [[Compiling]]
 * [[Downloading Data]]
 * [[Nature Run]]
+
+### Data assimilation
+* [[Atmosphere DA]]
