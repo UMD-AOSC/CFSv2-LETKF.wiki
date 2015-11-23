@@ -10,3 +10,6 @@ To download a 1 month set of conventional observations for the atmosphere, run:
 ./util/get_ncepobs.sh EMAIL PASSWD 2010010100 20100201
 ```
 (where `EMAIL` and `PASSWD` are for an account on `rda.ucar.edu`
+
+## Running an experiment
+TODO, finish writing this section
