@@ -5,9 +5,9 @@ CFSR data is needed as initial conditions for ensembles, verification, and as bo
 
 For example, to retreive the CFSR data needed for a T62 one month run (which consists of the ocean at the initial date, and atmosphere at every 6 hour throughout the run) of the CFS starting from Jan 1, 2010, run:
 ```
-./util/get_cfsr --start 2010010100 --end 2010020100 --atm
-./util/get_cfsr --start 2010010100 --ocn 
-./util/chgres_cfsr --start 2010010100 --end 2010020100 --ares 62
+./util/scripts/cfsr_get --start 2010010100 --end 2010020100 --atm
+./util/scripts/cfsr_get --start 2010010100 --ocn 
+./util/scripts/cfsr_chgres --start 2010010100 --end 2010020100 --ares 62
 ```
 
 The resulting files will be downloaded to ``./DATA/CFSR``
