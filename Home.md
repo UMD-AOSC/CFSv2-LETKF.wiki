@@ -17,4 +17,4 @@ After obtaining the CFSv2-LETKF repository, the following steps should get one r
 #### 2. Weekly-coupled observing system simulation experiment (OSSE)
 The following steps for a weakly coupled experiment assume that a nature run for several months is available starting at Jan 1, 2010,  though you can use whatever date you want.
 * Generating [[synthetic observations]]
-
+* initializing experiments
