@@ -59,4 +59,4 @@ You can check to make sure the following end files are produced in the given dir
 
 NOTE: using `make` in parallel build mode (i.e. `make -j n`) should work for most of the components. However, the original makefiles for the GFS do not have the dependencies defined correctly, so if there are build errors try rerunning make without parallel mode.
 
-**Next step in _Getting Started_: [[Downloading Data]]**
+**Next step in _Getting Started_: [[Downloading CFSR Data]]**

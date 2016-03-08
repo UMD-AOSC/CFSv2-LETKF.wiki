@@ -5,11 +5,16 @@ The ocean DA is built on the MOM-LETKF ([Penny, 2013](http://dx.doi.org/10.5194/
 
 The method of strong coupling (still being developed) is described in [Sluka, 2016](http://dx.doi.org/10.1002/2015GL067238)
 
-#### Getting Started
+
+## Tutorials
+
+#### 1. Getting Started
 After obtaining the CFSv2-LETKF repository, the following steps should get one running the CFS to generate a free running nature run.
 * [[Compiling]]
 * [[Downloading CFSR Data]]
 * [[Nature Run]]
 
-#### Weekly-coupled observing system simulation experiment (OSSE)
+#### 2. Weekly-coupled observing system simulation experiment (OSSE)
+The following steps for a weakly coupled experiment assume that a nature run for several months is available starting at Jan 1, 2010,  though you can use whatever date you want.
 * Generating [[synthetic observations]]
+
