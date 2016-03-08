@@ -24,4 +24,6 @@ Running the following lines will read in the real observations and use their loc
 ./util/scripts/genobs_ocn.py DATA/nature DATA/obs/ocn_ts_profs 2010010100 2010020100 DATA/obs/synthetic/ocn
 ```
 
+This will create observations every 6 hours. For the ocean, it does this by taking the daily binned locations and using 1/4 of them for each 6 hour period.
+
 **Next step in _Weakly-Coupled OSSE_: [[initializing experiments]]** 
