@@ -23,9 +23,9 @@ Only Ps, T, q, u, and v are currently being assimilated
 
 |ID |type |unit|
 |---|---|---|
-| ***2D (11xx)***| ||
+| ***2D (11xx)***| | |
 |1100|Ps|(mb)|
-|1110|rain||
+|1110|rain| |
 |***3D (12xx)***| ||
 |1210| T |(K)|
 |1211| Tv ||
@@ -55,27 +55,27 @@ Atmospheric observations are also identified by their platform of origin. This i
 
 ### Atmospheric Observations
 |used|ID|WMO type|description|
-|--|---|---|
+|--|---|---|---|
 |X| 1|ADPUPA|Upper air, rawinsondes|
-|| 2| AIRCAR|
-|| 3| AIRCFT||
+| | 2| AIRCAR| |
+| | 3| AIRCFT| |
 |X| 4| SATWND|satellite motion vectors for wind |
 |X| 5| PROFLR|vertical wind profiler|
 |X| 6| VADWND|vertical radar profile for wind|
-|| 7| SATEMP|
+| | 7| SATEMP| |
 |X| 8| ADPSFC|land surface stations|
 |X| 9| SFCSHP|ocean surface stations|
-||10| SFCBOG|
-||11| SPSSMI|
-||12| SYNDAT|
-||13| ERS1DA|
-||14| GOESND|
-||15| QKSWND|
-||16| MSONET|
-||17| SPGIPW|
-||18| RASSDA|
+| |10| SFCBOG| |
+| |11| SPSSMI| |
+| |12| SYNDAT| |
+| |13| ERS1DA| |
+| |14| GOESND| |
+| |15| QKSWND| |
+| |16| MSONET| |
+| |17| SPGIPW| |
+| |18| RASSDA| |
 |X|19| WDSATR|satellite scatterometer, (u,v over ocean)|
-||20| ASCATW|
-||21| TMPAPR|
+| |20| ASCATW| |
+| |21| TMPAPR| |
 ### Ocean observations
 Platform type is not currently being used for ocean observations
