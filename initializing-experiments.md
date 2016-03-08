@@ -1,4 +1,4 @@
-**Previous step in _Weekly-Coupled OSSE_: [[synthetic observations]]**
+**Previous step in _Weekly-Coupled OSSE_: generating [[synthetic observations]]**
 
 ## Initial directory creation / ensemble members
 For the initial background, the ensemble members are chosen from either the CFSR data or a nature run, from a year different than the initial date of our experiments.
@@ -30,4 +30,4 @@ It should be noted that the initial ensemble members are copied into the `anal` 
 ## LETKF configuration
 In addition to the initial ensemble members and directory structure, the `init_cycle` script will also create the `letkf.nml` file. This file is responsible for defining the runtime configuration parameters used by both the MOM-LETKF, GFS-LETKF, and respective observation operators. It defines parameters such as localization radius and inflation methods. The default values are probably fine to use, but examine the in-file comments, as well as the documentation at: [[LETKF configuration]]
 
-**Next step in _Weekly-Coupled OSSE_: [[running DA cycles]]
+**Next step in _Weekly-Coupled OSSE_: [[running DA cycles]]**
