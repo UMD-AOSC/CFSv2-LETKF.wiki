@@ -1,4 +1,4 @@
-**Previous step in _Weekly-Coupled OSSE_: [[Initializing Experiments]]**
+**Previous step in _Weakly-Coupled OSSE_: [[Initializing Experiments]]**
 
 The `slurm_cycle` script can be used on a SLURM based supercomputer, such as DT2. For systems using other scheduling systems you'll have to develop your own script, though this should serve as a guide
 

@@ -24,4 +24,4 @@ Running the following lines will read in the real observations and use their loc
 ./util/scripts/genobs_ocn.py DATA/nature DATA/obs/ocn_ts_profs 2010010100 2010020100 DATA/obs/synthetic/ocn
 ```
 
-**Next step in _Weekly-Coupled OSSE_: [[initializing experiments]]** 
+**Next step in _Weakly-Coupled OSSE_: [[initializing experiments]]** 
