@@ -54,8 +54,9 @@ Only T and S are currently being assimilated
 Atmospheric observations are also identified by their platform of origin. This information is not normally used within the LETKF, but can be if special localization is required (e.g. only assimilating scatterometer data into the ocean, for instance)
 
 ### Atmospheric Observations
+
 |used|ID|WMO type|description|
-|--|---|---|---|
+|---|---|---|---|
 |X| 1|ADPUPA|Upper air, rawinsondes|
 | | 2| AIRCAR| |
 | | 3| AIRCFT| |
@@ -77,5 +78,7 @@ Atmospheric observations are also identified by their platform of origin. This i
 |X|19| WDSATR|satellite scatterometer, (u,v over ocean)|
 | |20| ASCATW| |
 | |21| TMPAPR| |
+
+
 ### Ocean observations
 Platform type is not currently being used for ocean observations
