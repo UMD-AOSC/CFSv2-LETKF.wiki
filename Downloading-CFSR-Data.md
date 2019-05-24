@@ -5,9 +5,9 @@ CFSR data is needed as initial conditions for ensembles, verification, and as bo
 
 To download just the initial conditions for a single date at T62 for use in a nature run beginning at Jan 1, 2009, run:
 ```
-./util/scripts/cfsr_get --start 2009010100 --atm
-./util/scripts/cfsr_get --start 2009010100 --ocn
-./util/scripts/cfsr_chgres --start 2009010100 --ares 62
+./util/scripts/cfsr_get --start 2010010100 --atm
+./util/scripts/cfsr_get --start 2010010100 --ocn
+./util/scripts/cfsr_chgres --start 2010010100 --ares 62
 ```
 
 The resulting files will be downloaded to ``./DATA/CFSR``
