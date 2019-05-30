@@ -4,10 +4,10 @@
 For the initial background, the ensemble members are chosen from either the CFSR data or a nature run, from a year different than the initial date of our experiments.
 
 
-The following command will generate the initial ensemble members for a 40 member experiment, starting Jan 1, 2010, from a previously generated nature run:
+The following command will generate the initial ensemble members for a 10 member experiment, starting Jan 1, 2010, from a previously generated nature run:
 
 ```
-./run/init_cycle 2010010100 2009010100 DATA/exp 40 --nature DATA/nature
+./run/init_cycle 2010010100 DATA/exp 10 --nature DATA/nature
 ```
 
 Run the `init_cycle` command with the `-h` option to see the full documentation for the script
