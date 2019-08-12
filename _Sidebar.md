@@ -12,4 +12,4 @@
 3. [[Running DA cycles]]
 
 ### Analysis of results
-1.[Calculating Analysis Increments](https://github.com/UMD-AOSC/CFSv2-LETKF/wiki/Calculating-Analysis-Increments)
+1. [Calculating Analysis Increments](https://github.com/UMD-AOSC/CFSv2-LETKF/wiki/Calculating-Analysis-Increments)
