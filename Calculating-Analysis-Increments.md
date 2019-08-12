@@ -1,0 +1,1 @@
+The script cal_ai.py helps to calculate analysis increments from the grd files. It first converts the 
