@@ -1,17 +1,17 @@
-# Connect to Aaditya
+## Connect to Aaditya
 
-## set VPN
-
-
-## set account
+### set VPN
 
 
-# Github through ssh
+### set account
 
-# Compile CFS-LETKF
 
-# Fixed files for CFS-LETKF
+## connect to github through ssh
 
-# controlling scripts for LSF 
+## Compile CFS-LETKF
 
-# Run DA cycle
+## Fixed files for CFS-LETKF
+
+## controlling scripts for LSF 
+
+## Run DA cycles
