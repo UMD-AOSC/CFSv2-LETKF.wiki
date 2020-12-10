@@ -1,14 +1,14 @@
 ## Connect to Aaditya
 
-### set VPN
+### Set VPN
 
 
-### set account
+### Set account
 
 
-## connect to github through ssh
 
 ## Compile CFS-LETKF
+
 
 ## Fixed files for CFS-LETKF
 
