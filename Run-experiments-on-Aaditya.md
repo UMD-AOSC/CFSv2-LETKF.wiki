@@ -15,7 +15,7 @@ please refer to the instructions at  ftp://tropmet.res.in/VPN. You can find the 
 6. If changing the password in the future, log into `mn1` to make modifications and the change will be applied automatically to all nodes.
 
 ### Set github
-
+We can connect to GitHub through SSH. Please refer to https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh.
 
 ## Compile CFS-LETKF
 
