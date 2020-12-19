@@ -22,6 +22,9 @@ We can connect to GitHub through SSH. Please refer to https://docs.github.com/en
 ### Compile ESMF
 1. Download ESMF_3_1_0rp5 from https://earthsystemmodeling.org/static/releases.html.
 2. On Aaditya, load the Intel compiler 2014 `module load intel/2014`. Make sure the version of `mpiifort` is consistent with your `ifort`: `which mpiifort`, `which fort`
+3. Set two environmental variables: 
+`export ESMF_DIR=/backup2/your_usrname/your_preferred_directory`
+`export ESMF_COMM="intelmpi"`
 
 ## Run DA cycles
 
