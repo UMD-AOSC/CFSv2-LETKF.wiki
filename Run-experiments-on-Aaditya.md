@@ -1,13 +1,18 @@
 ## Structure of Aaditya computing nodes
-Each Aaditya computing node has 16 cores, and 64 GB RAM (60GB usable). The directory `/tmp/` for each computing node is 500MB so **don't write out temporary files into **`/tmp/` during the experiments. Everyone of our group can use at most 1280 cores simultaneously each time. 
+Each Aaditya computing node has 16 cores, and 64 GB RAM (60GB usable). The directory `/tmp/` for each computing node is 500MB so **don't write out temporary files into** `/tmp/` during the experiments. Everyone of our group can use at most 1280 cores simultaneously each time. 
 
 ## Connect to Aaditya
 
 ### Set VPN
+please refer to the instructions at  ftp://tropmet.res.in/VPN. You can find the username and password from the Eugenia's email "Re: VPN needed for us to access Aditya".
 
-
-### Set account
-
+### Set account for the first time
+1. After enable VPN, connect 10.119.14.10 with your Aaditya account and password provided by the Aaditya staff.
+2. Set the new password following the instructions given by Aaditya.
+3. Login into management node: `ssh mn1` with the password provided by the Aaditya staff.
+4. Change the password, and set it as the same as your new password in Step 2.
+5. Wait a few minutes for the system to update this new password to all computing nodes.
+6. If changing the password in the future, log into `mn1` to make modifications and the change will be applied automatically to all nodes.
 
 ### Set github
 
