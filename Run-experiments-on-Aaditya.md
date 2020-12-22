@@ -31,6 +31,11 @@ export ESMF_COMM="intelmpi"
 5. `make install`
 6. `make installcheck`
 
+### Compile CFS-LETKF
+1. 
+
+
+
 ## Run DA cycles
 
 ### Basic structure of Aaditya computing nodes
