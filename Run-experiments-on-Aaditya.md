@@ -68,12 +68,18 @@ set properly the vars `TMP_DIR_LOCAL`, `TMP_DIR_SHARED`, **`USE_TMP_DIR_LOCAL=0`
 
 ### Fixed files for CFS-LETKF
 Please copy the following files to your own directory:
-1. Fixed files for CFS:  
-2. Decoded PrepBUFR obs for Jun.-Aug. 2006:
+1. Fixed files for CFS:  `/backup2/cheng/shared/CFSv2-LETKF.data`
+2. Decoded PrepBUFR obs from `2006060100` to `2006080118`: `/backup2/cheng/shared/prepbufr`
 3. Ocean profiles from:
 4. NOAA L4 SST from:
-5. A sample 40-member initial condition from:
+5. Compressed sample 40-member initial condition of `2006060100` from: `/backup2/cheng/shared/backup_compressed`
 
 ### Test case
-1. you can use the new script `init_copy` under `/run` to generate the required file structure for CFS-LETKF running
+1. you can use the new script `init_copy` under `/run` to generate the required file structure for CFS-LETKF running. For example,
+```
+./init_copy --source /backup2/cheng/CFSv2-LETKF/DATA/backup --ares 126 2006060100 /backup2/cheng/CFSv2-LETKF/DATA/mem5 5
+```
 2. Start 1-day experiment: go to directory `/run`, then run the command
+```
+./lsf_cycle --aobs /backup2/cheng/CFSv2-LETKF/DATA/obs/atm_prepbufr --ares 126 --clear 24 --mem 40 /backup2/cheng/CFSv2-LETKF/DATA/mem40 2006060100 2006060200
+```
