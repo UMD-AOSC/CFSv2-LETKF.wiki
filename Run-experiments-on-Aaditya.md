@@ -54,7 +54,15 @@ Run the command `source config/setenv.sh` and then start compiling by following 
 
 ## Run DA cycles
 
-### Basic structure of Aaditya computing nodes
+### Modifications made for Aaditya
+The branch `Aaditya` has two main difference from the branch `develop`:
+1. Aaditya uses LSF instead of SLURM.
+2. The computing nodes of Aaditya has small temporary space.
+Based on these two situations, two solutions are developed:
+1. `lsf.py`, and `lsf_cycle` are created. They are similar to `slurm.py`, and `slurm_cycle`.
+2. Add option to disable `TMP_DIR_LOCAL`, and use shared directory only.
+
+### set vars in `setenv.Aaditya_intel2014.sh`
 
 ### Fixed files for CFS-LETKF
 
