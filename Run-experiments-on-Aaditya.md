@@ -58,12 +58,22 @@ Run the command `source config/setenv.sh` and then start compiling by following 
 The branch `Aaditya` has two main difference from the branch `develop`:
 1. Aaditya uses LSF instead of SLURM.
 2. The computing nodes of Aaditya has small temporary space.
+
 Based on these two situations, two solutions are developed:
 1. `lsf.py`, and `lsf_cycle` are created. They are similar to `slurm.py`, and `slurm_cycle`.
-2. Add option to disable `TMP_DIR_LOCAL`, and use shared directory only.
+2. Add option to disable `TMP_DIR_LOCAL`, and use shared directory `TMP_DIR_SHARED` only.
 
-### set vars in `setenv.Aaditya_intel2014.sh`
+### Set vars in setenv.Aaditya_intel2014.sh
+set properly the vars `TMP_DIR_LOCAL`, `TMP_DIR_SHARED`, **`USE_TMP_DIR_LOCAL=0`**, `FIX_DIR_AM`, `FIX_DIR_OM`, `OBS_ATM`
 
 ### Fixed files for CFS-LETKF
+Please copy the following files to your own directory:
+1. Fixed files for CFS:  
+2. Decoded PrepBUFR obs for Jun.-Aug. 2006:
+3. Ocean profiles from:
+4. NOAA L4 SST from:
+5. A sample 40-member initial condition from:
 
-### controlling scripts for LSF 
+### Test case
+1. you can use the new script `init_copy` under `/run` to generate the required file structure for CFS-LETKF running
+2. Start 1-day experiment: go to directory `/run`, then run the command
