@@ -1,5 +1,5 @@
 ## Structure of Aaditya computing nodes
-Each Aaditya computing node has 16 cores, and 64 GB RAM (60GB usable). The directory `/tmp/` for each computing node is 500MB so **don't write out temporary files into** `/tmp/` during the experiments. Everyone of our group can use at most 1280 cores simultaneously each time. 
+Each Aaditya computing node has 16 cores, and 64 GB RAM (60GB usable). The directory `/tmp/` for each computing node is 500MB so **don't write out temporary files into** `/tmp/` during the experiments. 
 
 ## Connect to Aaditya
 
@@ -17,6 +17,8 @@ please refer to the instructions at  ftp://tropmet.res.in/VPN. You can find the 
 ### Set github
 We can connect to GitHub through SSH. Please refer to https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh.
 
+Note: When generating the SSH key, **don't forget to set additional password!!!**
+
 ## Compile CFS-LETKF
 
 ### Compile ESMF
@@ -32,9 +34,23 @@ export ESMF_COMM="intelmpi"
 6. `make installcheck`
 
 ### Compile CFS-LETKF
-1. 
+1. get clone of CFS-LETKF from git@github.com:UMD-AOSC/CFSv2-LETKF.git
+```
+git clone git@github.com:UMD-AOSC/CFSv2-LETKF.git
+```
 
+2. check out the branch `Aaditya`:
+```
+git checkout Aaditya
+```
+If switched successfully, you should see `lsf.py`, `lsf_cycle` under directory `/run`.
 
+3. Modify var `ESMFDIR` in the file `config/makefile.Aaditya_intel2014.mk`. Make sure `MACHINE=Aaditya` in the file `letkf-mom/config/machine.sh`. Then 
+```
+ln -s makefile.Aaditya_intel2014.mk makefile.mk
+ln -s setenv.Aaditya_intel2014.sh setenv.sh
+```
+Run the command `source config/setenv.sh` and then start compiling by following the compiling instructions at https://github.com/UMD-AOSC/CFSv2-LETKF/wiki/Compiling with.
 
 ## Run DA cycles
 
