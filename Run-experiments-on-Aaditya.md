@@ -27,6 +27,9 @@ We can connect to GitHub through SSH. Please refer to https://docs.github.com/en
 export ESMF_DIR=/backup2/your_usrname/your_preferred_directory
 export ESMF_COMM="intelmpi"
 ```
+4. `make`
+5. `make install`
+6. `make installcheck`
 
 ## Run DA cycles
 
