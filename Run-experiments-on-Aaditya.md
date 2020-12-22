@@ -63,6 +63,8 @@ Based on these two situations, two solutions are developed:
 1. `lsf.py`, and `lsf_cycle` are created. They are similar to `slurm.py`, and `slurm_cycle`.
 2. Add option to disable `TMP_DIR_LOCAL`, and use shared directory `TMP_DIR_SHARED` only.
 
+Note for `lsf.py`, the function of banning nodes is not finished yet. So do not use it.
+
 ### Set vars in setenv.Aaditya_intel2014.sh
 set properly the vars `TMP_DIR_LOCAL`, `TMP_DIR_SHARED`, **`USE_TMP_DIR_LOCAL=0`**, `FIX_DIR_AM`, `FIX_DIR_OM`, `OBS_ATM`
 
