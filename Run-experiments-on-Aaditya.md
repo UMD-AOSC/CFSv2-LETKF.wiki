@@ -83,3 +83,4 @@ Please copy the following files to your own directory:
 ```
 ./lsf_cycle --aobs /backup2/cheng/CFSv2-LETKF/DATA/obs/atm_prepbufr --ares 126 --clear 24 --mem 40 /backup2/cheng/CFSv2-LETKF/DATA/mem40 2006060100 2006060200
 ```
+3. After finishing the experiment, check the controller log file to see if there is any error. Then check the ATM-LETKF log file for each cycle to see if observations are correctly assimilated.
