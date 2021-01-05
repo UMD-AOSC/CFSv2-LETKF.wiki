@@ -4,10 +4,10 @@ Each Aaditya computing node has 16 cores, and 64 GB RAM (60GB usable). The direc
 ## Connect to Aaditya
 
 ### Set VPN
-please refer to the instructions at  ftp://tropmet.res.in/VPN. You can find the username and password from the Eugenia's email "Re: VPN needed for us to access Aditya".
+please refer to the instructions from the mail sent by the Aaditya staff. You can find the username and password from the Eugenia's email "Re: VPN needed for us to access Aditya".
 
 ### Set account for the first time
-1. After enable VPN, connect 10.119.14.10 with your Aaditya account and password provided by the Aaditya staff.
+1. After enabling VPN, connect Aaditya with your account and password provided by the Aaditya staff.
 2. Set the new password following the instructions given by Aaditya.
 3. Login into management node: `ssh mn1` with the password provided by the Aaditya staff.
 4. Change the password, and set it as the same as your new password in Step 2.
