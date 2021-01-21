@@ -1,6 +1,6 @@
 ## Update codes and CFS fixed files
 ### Codes
-`fetch/merge` the branch `Aaditya` (The latest commit should be `cc1fd42` by running `git log`).
+`fetch/merge` the branch `Aaditya` (The latest commit should be at least `cc1fd42` by running `git log`).
 Ensure the following positions are correct:
 
 1. `run/run_fcst`: `for y in range(1956,2013+1):`
@@ -22,15 +22,18 @@ If you haven't copied fixed files, you can simply copy the whole directory
 ## locations of resources
 ### obs
 Currently I have put obs from 0000UTC Jan 1 to 1800UTC Mar 3 in 2010. 
-1. atm obs: `/backup2/chen/shared/`
-2. ocn obs: `/backup2/chen/shared/`
+1. atm obs (prepBUFR): `/backup2/chen/shared/wcda_obs/atm_prepbufr`
+2. ocn obs (tsprofile+L4_GHRSST): `/backup2/chen/shared/wcda_obs/cfs_ocn`
 
-### analysis ensembles
-One full cycle in each month is saved. 
+### ensembles
+One full cycle in each month is saved. There are **12** files (1 flux, 2 atm, 9 ocn) for each member in 1-cycle.
 
-| cycle saved |
-|------|
-|2010010100|
+| cycle saved |description|location |
+|------|------|-------|
+|2010010100|IC with 10-day SST nudging after 4-month free-run|/backup2/chen/shared/anal_free40_sstnudge10|
+|2010020100|analysis ens|/backup2/chen/shared/wcda|
+|2010020100|analysis ens|/backup2/chen/shared/wcda|
+|2010030100| | |
 
 ### configuration files
 
