@@ -1,14 +1,14 @@
-# update codes and CFS fixed files
+## update codes and CFS fixed files
 
-# locations of resources
-## obs
+## locations of resources
+### obs
 
-## ensemble members
+### ensemble members
 
-## configuration files
+### configuration files
 
-# run the baseline experiments
+## run the baseline experiments
 
-## copy the initial ensembles
+### copy the initial ensembles
 
-## run the experiment
+### run the experiment
