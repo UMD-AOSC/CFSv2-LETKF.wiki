@@ -19,8 +19,8 @@ If you haven't copied fixed files, you can simply copy the whole directory
 `cp -r /backup2/cheng/shared/CFSv2-LETKF.data your_desired_location`
 
 
-## locations of resources
-### obs
+## Locations of resources
+### Obs
 
 | obs type |frequency|range |location |
 |------|--|------|-------|
@@ -28,20 +28,29 @@ If you haven't copied fixed files, you can simply copy the whole directory
 |ocn obs (tsprofile+L4_GHRSST)| daily | 20100101 to 20101231|/backup2/chen/shared/wcda_obs/cfs_ocn|
 
 
-### ensembles
+### Ensembles
 One full cycle in each month is saved. There are **12** files (1 flux, 2 atm, 9 ocn) for each member in 1-cycle.
 
 | cycle saved |description|location |
 |------|------|-------|
 |2010010100|IC with 10-day SST nudging after 4-month free-run|/backup2/chen/shared/anal_free40_sstnudge10|
 |2010020100|analysis ens|/backup2/chen/shared/wcda|
-|2010020100|analysis ens|/backup2/chen/shared/wcda|
 |2010030100| | |
 
-### configuration files
+### Configuration files
+configuration files for CFS and LETKF are stored at `/backup2/chen/shared/wcda_cfg`. Note we disable SST nudging and use 30-day SSS nudging (see nemo.nml)
 
-## run the baseline experiments
+## Run the baseline experiments
 
-### copy the initial ensembles
+### Copy the initial ensembles
+Use script `run/init_copy` to prepare a directory required by CFS-LETKF. Don't forget adding the option **`--copyflux`**
 
-### run the experiment
+`./init_copy --copyflux --source /backup2/chen/shared/anal_free40_sstnudge10 --ares 126 2010010100 /backup2/cheng/CFSv2-LETKF/DATA/wcda 40`
+
+will generate the experiment directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda` by using members from `/backup2/chen/shared/anal_free40_sstnudge10`.
+
+### Update the configuration files!!!!
+
+### Run the DA cycle
+
+### Save analysis cycles
