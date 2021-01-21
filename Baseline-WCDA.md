@@ -46,6 +46,12 @@ configuration files for CFS and LETKF are stored at `/backup2/chen/shared/wcda_c
 ## Run the baseline experiments
 These steps should be repeated every time you want to launch a new experiment. Here assume that we want to perform a 40-member WCDA under directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda`
 
+### load environments for CFS-LETKF
+Under directory `run`, run
+```
+source ../config/setenv.sh 
+```
+
 ### Copy the initial ensembles
 Use script `run/init_copy` to prepare a directory required by CFS-LETKF. Don't forget adding the option **`--copyflux`**
 
