@@ -27,7 +27,7 @@ cp -r /backup2/cheng/shared/CFSv2-LETKF.data your_desired_location
 
 | obs type |frequency|range |location |
 |------|--|------|-------|
-|atm obs (prepBUFR)| 6hr | 00UTC 20100101 to 18UTC 20100731|/backup2/chen/shared/wcda_obs/atm_prepbufr|
+|atm obs (prepBUFR)| 6hr | 00UTC 20100101 to 18UTC 20100701|/backup2/chen/shared/wcda_obs/atm_prepbufr|
 |ocn obs (tsprofile+L4_GHRSST)| daily | 20100101 to 20101231|/backup2/chen/shared/wcda_obs/cfs_ocn|
 
 
