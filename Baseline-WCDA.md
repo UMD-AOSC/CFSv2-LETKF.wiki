@@ -21,9 +21,12 @@ If you haven't copied fixed files, you can simply copy the whole directory
 
 ## locations of resources
 ### obs
-Currently I have put obs from 0000UTC Jan 1 to 1800UTC Mar 3 in 2010. 
-1. atm obs (prepBUFR): `/backup2/chen/shared/wcda_obs/atm_prepbufr`
-2. ocn obs (tsprofile+L4_GHRSST): `/backup2/chen/shared/wcda_obs/cfs_ocn`
+
+| obs type |frequency|range |location |
+|------|--|------|-------|
+|atm obs (prepBUFR)| 6hr | 00UTC 20100101 to 18UTC 20100731|/backup2/chen/shared/wcda_obs/atm_prepbufr|
+|ocn obs (tsprofile+L4_GHRSST)| daily | 20100101 to 20101231|/backup2/chen/shared/wcda_obs/cfs_ocn|
+
 
 ### ensembles
 One full cycle in each month is saved. There are **12** files (1 flux, 2 atm, 9 ocn) for each member in 1-cycle.
