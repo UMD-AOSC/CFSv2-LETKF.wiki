@@ -8,7 +8,7 @@
 
 ### Weakly-coupled OSSE
 1. [[Generating synthetic observations]]
-2. [[initializing experiments]]
+2. [[Initializing experiments]]
 3. [[Running DA cycles]]
 
 ### Analysis of results
