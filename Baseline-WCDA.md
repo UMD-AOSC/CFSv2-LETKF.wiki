@@ -75,4 +75,4 @@ nohup ./lsf_cycle  --aobs /backup2/cheng/CFSv2-LETKF/DATA/obs/atm_prepbufr --oob
 ```
 
 ### Save specific analysis cycles
-Use the script `save_cycle`
+You can use the script `save_cycle`.
