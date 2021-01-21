@@ -44,6 +44,7 @@ One full cycle in each month is saved. There are **12** files (1 flux, 2 atm, 9 
 configuration files for CFS and LETKF are stored at `/backup2/chen/shared/wcda_cfg`. Note we disable SST nudging and use 30-day SSS nudging (see nemo.nml)
 
 ## Run the baseline experiments
+These steps should be repeated every time you want to launch a new experiment. Here assume that we want to perform a 40-member WCDA under directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda`
 
 ### Copy the initial ensembles
 Use script `run/init_copy` to prepare a directory required by CFS-LETKF. Don't forget adding the option **`--copyflux`**
@@ -52,10 +53,20 @@ Use script `run/init_copy` to prepare a directory required by CFS-LETKF. Don't f
 ./init_copy --copyflux --source /backup2/chen/shared/anal_free40_sstnudge10 --ares 126 2010010100 /backup2/cheng/CFSv2-LETKF/DATA/wcda 40
 ```
 
-will generate the experiment directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda` by using members from `/backup2/chen/shared/anal_free40_sstnudge10`.
+will generate the experiment directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda` by using 40 members from `/backup2/chen/shared/anal_free40_sstnudge10`.
 
-### Update the configuration files!!!!
+### Update the configuration files (Most important !!!!)
+Update LETKF and CFS namelists
+```
+cp /backup2/chen/shared/wcda_cfg/* /backup2/cheng/CFSv2-LETKF/DATA/wcda/cfg/.
+```
+Open nemo.nml and ensure the SST nudging is turned off and SSS nudging is 30 days.
 
 ### Run the DA cycle
+Use the script `lsf_cycle` to launch 1-month experiment
+```
+nohup ./lsf_cycle  --aobs /backup2/cheng/CFSv2-LETKF/DATA/obs/atm_prepbufr --oobs /backup2/cheng/CFSv2-LETKF/DATA/obs/cfs_ocn/CFSOBS --ares 126 --clear 24 --mem 40 /backup2/cheng/CFSv2-LETKF/DATA/wcda 2010010100 2010020100 &
+```
 
 ### Save analysis cycles
+Use the script `save_cycle`
