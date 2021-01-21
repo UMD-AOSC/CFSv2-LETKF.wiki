@@ -11,12 +11,15 @@ If they don't show the values here, then your branch `Aaditya` is not up-to-date
 ### Fixed files
 
 We need CO2 files after 2010. If you have copied CFS fixed files to your own directory before, enter the directory `CFSv2-LETKF.data/fix/fix_am` and copy latest CO2 files
-
-`cp /backup2/cheng/shared/CFSv2-LETKF.data/fix/fix_am/global_co2historicaldata_201* .`
+```
+cp /backup2/cheng/shared/CFSv2-LETKF.data/fix/fix_am/global_co2historicaldata_201* .
+```
 
 If you haven't copied fixed files, you can simply copy the whole directory
 
-`cp -r /backup2/cheng/shared/CFSv2-LETKF.data your_desired_location`
+```
+cp -r /backup2/cheng/shared/CFSv2-LETKF.data your_desired_location
+```
 
 
 ## Locations of resources
@@ -45,7 +48,9 @@ configuration files for CFS and LETKF are stored at `/backup2/chen/shared/wcda_c
 ### Copy the initial ensembles
 Use script `run/init_copy` to prepare a directory required by CFS-LETKF. Don't forget adding the option **`--copyflux`**
 
-`./init_copy --copyflux --source /backup2/chen/shared/anal_free40_sstnudge10 --ares 126 2010010100 /backup2/cheng/CFSv2-LETKF/DATA/wcda 40`
+```
+./init_copy --copyflux --source /backup2/chen/shared/anal_free40_sstnudge10 --ares 126 2010010100 /backup2/cheng/CFSv2-LETKF/DATA/wcda 40
+```
 
 will generate the experiment directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda` by using members from `/backup2/chen/shared/anal_free40_sstnudge10`.
 
