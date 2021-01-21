@@ -12,7 +12,7 @@ If they don't show the values here, then your branch `Aaditya` is not up-to-date
 
 We need CO2 files after 2010. If you have copied CFS fixed files to your own directory before, enter the directory `CFSv2-LETKF.data/fix/fix_am` and copy latest CO2 files
 ```
-cp /backup2/cheng/shared/CFSv2-LETKF.data/fix/fix_am/global_co2historicaldata_201* .
+cp /backup2/cheng/shared/CFSv2-LETKF.data/fix_am/global_co2historicaldata_201* .
 ```
 
 If you haven't copied fixed files, you can simply copy the whole directory
@@ -27,7 +27,7 @@ cp -r /backup2/cheng/shared/CFSv2-LETKF.data your_desired_location
 
 | obs type |frequency|range |location |
 |------|--|------|-------|
-|atm obs (prepBUFR)| 6hr | 00UTC 20100101 to 18UTC 20100701|/backup2/chen/shared/wcda_obs/atm_prepbufr|
+|atm obs (prepBUFR)| 6hr | 00UTC 20100101 to 18UTC 20100701 (continuing) |/backup2/chen/shared/wcda_obs/atm_prepbufr|
 |ocn obs (tsprofile+L4_GHRSST)| daily | 20100101 to 20101231|/backup2/chen/shared/wcda_obs/cfs_ocn|
 
 
@@ -38,7 +38,10 @@ One full cycle in each month is saved. There are **12** files (1 flux, 2 atm, 9 
 |------|------|-------|
 |2010010100|IC with 10-day SST nudging after 4-month free-run|/backup2/chen/shared/anal_free40_sstnudge10|
 |2010020100|analysis ens|/backup2/chen/shared/wcda|
-|2010030100| | |
+|2010030100|analysis ens|/backup2/chen/shared/wcda|
+|2010040100|analysis ens|/backup2/chen/shared/wcda|
+|continuing|||
+
 
 ### Configuration files
 configuration files for CFS and LETKF are stored at `/backup2/chen/shared/wcda_cfg`. Note we disable SST nudging and use 30-day SSS nudging (see nemo.nml)
@@ -46,7 +49,7 @@ configuration files for CFS and LETKF are stored at `/backup2/chen/shared/wcda_c
 ## Run the baseline experiments
 These steps should be repeated every time you want to launch a new experiment. Here assume that we want to perform a 40-member WCDA under directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda`
 
-### load environments for CFS-LETKF
+### Load environments for CFS-LETKF
 Under directory `run`, run
 ```
 source ../config/setenv.sh 
