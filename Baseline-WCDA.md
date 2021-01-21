@@ -68,5 +68,5 @@ Use the script `lsf_cycle` to launch 1-month experiment
 nohup ./lsf_cycle  --aobs /backup2/cheng/CFSv2-LETKF/DATA/obs/atm_prepbufr --oobs /backup2/cheng/CFSv2-LETKF/DATA/obs/cfs_ocn/CFSOBS --ares 126 --clear 24 --mem 40 /backup2/cheng/CFSv2-LETKF/DATA/wcda 2010010100 2010020100 &
 ```
 
-### Save analysis cycles
+### Save specific analysis cycles
 Use the script `save_cycle`
