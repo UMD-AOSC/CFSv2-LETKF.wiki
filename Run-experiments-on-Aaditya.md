@@ -4,7 +4,7 @@ Each Aaditya computing node has 16 cores, and 64 GB RAM (60GB usable). The direc
 ## Connect to Aaditya
 
 ### Set VPN
-please refer to the instructions from the mail sent by the Aaditya staff. You can find the username and password from the Eugenia's email "Re: VPN needed for us to access Aditya".
+Please refer to the instructions from the mail sent by the Aaditya staff. You can find the username and password from the Eugenia's email "Re: VPN needed for us to access Aditya".
 
 ### Set account for the first time
 1. After enabling VPN, connect Aaditya with your account and password provided by the Aaditya staff.
