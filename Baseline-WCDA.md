@@ -37,10 +37,10 @@ One full cycle in each month is saved. There are **12** files (1 flux, 2 atm, 9 
 | cycle saved |description|location |
 |------|------|-------|
 |2010010100|IC with 10-day SST nudging after 4-month free-run|/backup2/chen/shared/anal_free40_sstnudge10|
-|2010020100|analysis ens|/backup2/chen/shared/wcda|
-|2010030100|analysis ens|/backup2/chen/shared/wcda|
-|2010040100|analysis ens|/backup2/chen/shared/wcda|
-|2010050100|analysis ens|/backup2/chen/shared/wcda|
+|2010020100|WCDA analysis ens|/backup2/chen/shared/wcda|
+|2010030100|WCDA analysis ens|/backup2/chen/shared/wcda|
+|2010040100|WCDA analysis ens|/backup2/chen/shared/wcda|
+|2010050100|WCDA analysis ens|/backup2/chen/shared/wcda|
 |continuing|||
 
 
