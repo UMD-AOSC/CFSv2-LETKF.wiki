@@ -70,7 +70,7 @@ Update LETKF and CFS namelists
 ```
 cp /backup2/chen/shared/wcda_cfg/* /backup2/cheng/CFSv2-LETKF/DATA/wcda/cfg/.
 ```
-Open nemo.nml and ensure the SST nudging is turned off and SSS nudging is 30 days.
+Open `nemo.nml` and ensure the SST nudging is turned off and SSS nudging is 30 days.
 
 ### Run the DA cycle
 Use the script `lsf_cycle` to launch 1-month experiment
