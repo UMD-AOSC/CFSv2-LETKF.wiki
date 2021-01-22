@@ -77,7 +77,7 @@ Please copy the following files to your own directory:
 5. Compressed sample 40-member initial condition of `2006060100` from: `/backup2/cheng/shared/backup_compressed`
 
 ### Test case
-1. you can use the new script `init_copy` under `/run` to generate the required file structure for CFS-LETKF running. For example,
+1. You can use the new script `init_copy` under `/run` to generate the required file structure for CFS-LETKF running. For example,
 ```
 ./init_copy --source /backup2/cheng/CFSv2-LETKF/DATA/backup --ares 126 2006060100 /backup2/cheng/CFSv2-LETKF/DATA/mem5 5
 ```
