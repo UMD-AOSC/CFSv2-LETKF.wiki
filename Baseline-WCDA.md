@@ -47,7 +47,7 @@ One full cycle in each month is saved. There are **12** files (1 flux, 2 atm, 9 
 ### Configuration files
 configuration files for CFS and LETKF are stored at `/backup2/chen/shared/wcda_cfg`. Note we disable SST nudging and use 30-day SSS nudging (see nemo.nml)
 
-## Run the baseline experiments
+## Run the baseline experiment
 These steps should be repeated every time you want to launch a new experiment. Here assume that we want to perform a 40-member WCDA under directory `/backup2/cheng/CFSv2-LETKF/DATA/wcda`
 
 ### Load environments for CFS-LETKF
